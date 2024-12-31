@@ -4,7 +4,7 @@ Patbox has recently created a complete guide for customizing the Polymer Autohos
 
 
 ## How to construct an altar:
-1. Locate the block chosen as the altar block. This can be found in the mod's config file inside of the config folder.
+1. Locate the block chosen as the altar block. This can be found using `/gamerule lifesteal:altarBlock`.
 2. Place that block on a piece of 3x3 flat ground.
 3. Place a candle on each of the 4 cardinal directions.
 4. Light all four candles.
@@ -19,7 +19,7 @@ You should get an output that either says you revived the person, or that it fai
 
 
 ## How to exchange hearts:
-Shift right-click on the altar block to exchange hearts for heart items. If the exchange does not work, most likely you have altars disabled or your health is too low.
+Shift right-click on the altar block with an empty hand to exchange hearts for heart items. If the exchange does not work, most likely you have altars disabled or your health is too low.
 
 
 ## How to gift hearts:
@@ -28,4 +28,4 @@ Shift right-click on the altar block to exchange hearts for heart items. If the 
 
 
 ## How to reset the death bans:
-There is an admin command to do this: `/resetLifeStealBans`
+There is an admin command to do this: `/revive <player>`
