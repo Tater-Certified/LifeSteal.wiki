@@ -1,8 +1,7 @@
 # Gamerule Descriptions
-## Deprecated Gamerules (Don't use!):
+## Removed Gamerules:
 - `lifesteal:banWhenMinHealth`: Replaced by `lifesteal:deathAction`
 - `lifesteal:spectateWhenMinHealth`: Replaced by `lifesteal:deathAction`
-## Migration
 - `lifesteal:unbanOnRevival`: Allows the revival and unbanning of pre-1.4.0 deaths
 ## Player
 - `lifesteal:playerKillOnly`: Whether to enforce losing hearts from only PVP
@@ -20,3 +19,5 @@
 ## Feature Toggles
 - `lifesteal:enableAltars`: Whether to enable using altars, or instead use the corresponding commands.
 - `lifesteal:giftHearts`: Allows gifting hearts to other players using the altar or command.
+## Altar Block
+- `lifesteal:altarBlock`: What block to set as the altar center
