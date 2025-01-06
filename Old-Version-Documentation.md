@@ -19,6 +19,26 @@ allowed. This gamerule was replaced by `lifesteal:deathAction ban` in version
 
 ---
 
+### Gamerule: lifesteal:spectateWhenMinHealth
+
+**1.0.0 - 1.3.2**
+
+This gamerule forced players into spectator mode when they hit the minimum health
+allowed. This gamerule was replaced by `lifesteal:deadAction spectator` in version
+1.4.0.
+
+---
+
+### Gamerule: lifesteal:unbanOnRevival
+
+**1.4.0 - 1.4.3**
+
+This gamerule helped migrate player data from 1.3.x by unbanning players with that
+player data that matched that version's format. This was removed in preparation
+for the complete rewrite of LifeSteal.
+
+---
+
 ### Vein Config
 
 **1.0.0 - 1.2.0**
