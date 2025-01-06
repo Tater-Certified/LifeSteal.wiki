@@ -1,8 +1,4 @@
 # Gamerule Descriptions
-## Removed Gamerules:
-- `lifesteal:banWhenMinHealth`: Replaced by `lifesteal:deathAction`
-- `lifesteal:spectateWhenMinHealth`: Replaced by `lifesteal:deathAction`
-- `lifesteal:unbanOnRevival`: Allows the revival and unbanning of pre-1.4.0 deaths
 ## Player
 - `lifesteal:playerKillOnly`: Whether to enforce losing hearts from only PVP
 - `lifesteal:deathAction`: Type of punishment for reaching the minimum health
@@ -12,6 +8,7 @@
   - `uninitialized`: For debug purposes only; do not use!
 - `lifesteal:minPlayerHealth`: The threshold to be considered "dead". It is measured in health points with a minimum limit of 1.
 - `lifesteal:maxPlayerHealth`: The maximum amount of health points a player can have. The minimum limit is 1.
+- `lifesteal:autoRevivalSeconds`: The amount of seconds till a player is automatically revived. If set to 0, this feature is disabled.
 ## Health
 - `lifesteal:healthPerUse`: The amount of health points a player should receive when consuming a heart item. The minimum limit is 0.
 - `lifesteal:stealAmount`: The amount of health points "stolen" from a player when killing them. The minimum limit is 0.
