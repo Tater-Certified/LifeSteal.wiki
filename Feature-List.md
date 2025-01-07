@@ -10,3 +10,10 @@
 - Optional commands if the altar feature is disabled
 - Revival of offline players
 - Safeguards against heart duplication
+## Recipes:
+### Heart Crystals:
+![crystal_recipe](https://github.com/user-attachments/assets/1e40f1ce-95db-4ed7-bbe8-67e09e9a8011)
+### Heart Dust:
+![dust_recipe](https://github.com/user-attachments/assets/9d3ebb17-5268-47e0-8a44-c29dbec86988)
+### Hearts
+![heart_recipe](https://github.com/user-attachments/assets/f99a3afb-d949-44f4-8ad4-91faf848ae7f)
