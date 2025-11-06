@@ -1,6 +1,10 @@
 # Gamerule Descriptions
 ## Player
-- `lifesteal:playerKillOnly`: Whether to enforce losing hearts from only PVP
+- `lifesteal:playerKillOnly`: Whether to enforce losing hearts from only PVP. **<u>Removed in 2.3.0**
+- `lifesteal:deathCriteria`: The criteria required for hearts to be removed
+  - `PLAYER_ONLY`: Only being killed by a player removes hearts
+  - `ANY_DEATH`: Any death will remove hearts (destroy hearts)
+  - `ANY_DEATH_DROP_HEART`: Any death will remove a heart and drop it as an item
 - `lifesteal:deathAction`: Type of punishment for reaching the minimum health
   - `ban`: Bans the player
   - `revive`: Automatically revives the player
