@@ -13,18 +13,30 @@ Your final construction should look like this:
 
 ![Capture](https://github.com/Tater-Certified/LifeSteal/assets/66036033/21a0d761-8169-4e2d-8901-1466329b676c)
 ## How to revive a player:
+### Altar
 1. Rename a heart item in an anvil to the player's username that you wish to revive.
 2. Shift right-click the heart item on the altar block.
 You should get an output that either says you revived the person, or that it failed. If it failed, most likely the user does not exist, or the user is still alive.
+### Command
+1. Hold a heart in your main hand.
+2. Execute /revive <player>.
+### Totem of Rebirth
+1. Right-click with a Totem of Rebirth in your hand.
+2. When the menu appears, right-click on the player you wish to revive.
 
 
 ## How to exchange hearts:
-Shift right-click on the altar block with an empty hand to exchange hearts for heart items. If the exchange does not work, most likely you have altars disabled or your health is too low.
+### Altars
+1. Shift right-click on the altar block with an empty hand to exchange hearts for heart items. If the exchange does not work, most likely you have altars disabled or your health is too low.
+### Command
+1. Execute the command /withdraw <hearts>
 
 
 ## How to gift hearts:
-- Standard way: Exchange your hearts for a heart item and then give those items to another player
-- Command way: Use `/gift <player>` to directly give them health points from your health. This is measured in health points, not hearts. 1 heart = 2 HP
+### No Command
+1. Exchange your hearts for a heart item and then give those items to another player
+### Command
+1. Execute `/gift <player>`
 
 
 ## How to reset the death bans:
