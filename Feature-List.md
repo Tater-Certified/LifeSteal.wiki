@@ -17,3 +17,6 @@
 ![dust_recipe](https://github.com/user-attachments/assets/9d3ebb17-5268-47e0-8a44-c29dbec86988)
 ### Hearts
 ![heart_recipe](https://github.com/user-attachments/assets/f99a3afb-d949-44f4-8ad4-91faf848ae7f)
+### Totem of Rebirth
+<img width="256" height="128" alt="image" src="https://github.com/user-attachments/assets/030ee3e0-97cc-41d1-b430-2a374a307657" />
+
