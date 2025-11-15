@@ -9,6 +9,33 @@ This is a description of the feature
 
 ---
 
+### Gamerule: lifesteal:giftHearts
+
+**1.0.0 - 2.2.1**
+
+Allows gifting hearts to other players using the altar or command. This gamerule was replaced by `lifesteal:giftMethod` in version
+2.3.0.
+
+---
+
+### Gamerule: lifesteal:enableAltars
+
+**1.0.0 - 2.2.1**
+
+Whether to enable using altars, or instead use the corresponding commands. This gamerule was replaced by multiple gamerules in version
+2.3.0.
+
+---
+
+### Gamerule: lifesteal:playerKillOnly
+
+**1.0.0 - 2.2.1**
+
+Whether to enforce losing hearts from only PVP. This gamerule was replaced by `lifesteal:deathCriteria` in version
+2.3.0.
+
+---
+
 ### Gamerule: lifesteal:banWhenMinHealth
 
 **1.0.0 - 1.3.2**
