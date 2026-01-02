@@ -17,7 +17,7 @@
 - `lifesteal:giftMethod`: The method used to gift hearts to another player
   - `NONE`: Disables gifting
   - `COMMAND`: Gift with the /gift command
-  - `ALTAR`: Gift with the altar multi-block
+  - `MANUAL`: Gift by dropping hearts to other players manually
 - `lifesteal:withdrawMethod`: The method used to withdraw hearts into heart items
   - `NONE`: Disables withdrawing hearts
   - `COMMAND`: Withdraw with the /withdraw command
