@@ -15,7 +15,6 @@
   - `ALTAR`: Revive with the altar multi-block
   - `TOTEM`: Revive using the totem of rebirth
 - `lifesteal:giftMethod`: The method used to gift hearts to another player
-  - `NONE`: Disables gifting
   - `COMMAND`: Gift with the /gift command
   - `MANUAL`: Gift by dropping hearts to other players manually
 - `lifesteal:withdrawMethod`: The method used to withdraw hearts into heart items
