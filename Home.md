@@ -5,7 +5,7 @@ The LifeSteal-Fabric mod brings the well-known "lifesteal" Minecraft series into
 - Minecraft 1.19 - 1.21.10
 - Fabric Loader
 - Fabric API
-- Unruled API
+- Unruled API (*Excludes 2.4.0)
 - Polymer (Integrated)
 - SGUI (Integrated)
 - ServerTranslationsAPI (Integrated)
