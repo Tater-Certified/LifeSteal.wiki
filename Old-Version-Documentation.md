@@ -9,6 +9,8 @@ This is a description of the feature
 
 ---
 
+## GameRules
+
 ### Gamerule: lifesteal:giftHearts
 
 **2.2.1**
@@ -91,6 +93,8 @@ Sets the maximum amount of health a player can have. This gamerule was replaced 
 2.4.0.
 
 ---
+
+## Other
 
 ### Vein Config
 
