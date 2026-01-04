@@ -4,7 +4,7 @@ Patbox has recently created a complete guide for customizing the Polymer Autohos
 
 
 ## How to construct an altar:
-1. Locate the block chosen as the altar block. This can be found using `/gamerule lifesteal:altarBlock`.
+1. Locate the block chosen as the altar block. This can be found using `/gamerule lifesteal:altar_block`.
 2. Place that block on a piece of 3x3 flat ground.
 3. Place a candle on each of the 4 cardinal directions.
 4. Light all four candles.
@@ -36,11 +36,10 @@ You should get an output that either says you revived the person, or that it fai
 ### No Command
 1. Exchange your hearts for a heart item and then give those items to another player
 ### Command
-1. Execute `/gift <player>`
+1. Execute `/gift <player> <hearts>`
 
-
-## How to reset the death bans:
-There is an admin command to do this: `/revive <player>`
+## How to reset the death ban for a player:
+There is an admin command to do this: `/admin-revive <player>`
 
 ## How to configure ores with a datapack:
 1. Download the [Example Pack](https://github.com/user-attachments/files/18325847/lifesteal_example_pack.zip)
