@@ -42,6 +42,7 @@ You should get an output that either says you revived the person, or that it fai
 There is an admin command to do this: `/admin-revive <player>`
 
 ## How to configure ores with a datapack:
+**Note:** When using the example data, be sure to redownload it when updating the mod if you find weird translations, missing recipes, weird ore generation, etc.
 1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
 2. Locate `data/lifesteal/worldgen/placed_feature/heart_ore.json`
 3. Open the file:
@@ -117,6 +118,7 @@ There is an admin command to do this: `/admin-revive <player>`
 8. Save the files and insert the datapack into the `world/datapacks` folder and do `/datapacks enable <lifesteal_datapack>` after restarting
 
 ## How to configure recipes with a datapack
+**Note:** When using the example data, be sure to redownload it when updating the mod if you find weird translations, missing recipes, weird ore generation, etc.
 1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
 2. Locate `data/lifesteal/recipe`
 3. Select the json of the item whose recipe should be changed:
@@ -148,6 +150,7 @@ Additionally keys can be added or removed just be adding or removing lines in th
 **Note: Recipes can also be created by adding new json files to the datapack**
 
 ## How to configure loot tables:
+**Note:** When using the example data, be sure to redownload it when updating the mod if you find weird translations, missing recipes, weird ore generation, etc.
 1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
 2. Locate `data/lifesteal/loot_table/blocks`
 3. Open the json for the block whose loot table should be edited:
@@ -211,6 +214,7 @@ Additionally keys can be added or removed just be adding or removing lines in th
 5. Save the files and insert the datapack into the `world/datapacks` folder and do `/datapacks enable <lifesteal_datapack>` after restarting
 
 ## How to configure text:
+**Note:** When using the example data, be sure to redownload it when updating the mod if you find weird translations, missing recipes, weird ore generation, etc.
 1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
 2. Locate `data/lifesteal/lang/en_us.json`
   - If your language is not present, feel free to create your own file and translate all of the keys!
@@ -223,46 +227,13 @@ Additionally keys can be added or removed just be adding or removing lines in th
 
   "block.lifesteal.heart_ore": "Heart Ore",
   "block.lifesteal.deepslate_heart_ore": "Deepslate Heart Ore",
-
-  "lifesteal.admin.revive": "%s has been revived.",
-
-  "lifesteal.failure.unknown": "Unknown fault. If you're the server admin, check logs.",
-
-  "lifesteal.gameplay.death": "You lost your last life. You now must be revived.",
-  "lifesteal.gameplay.death_time": "You lost your last life.\nYou will be revived in %s seconds.",
-  "lifesteal.gameplay.low_health": "You have insufficient health for this task.",
-  "lifesteal.gameplay.max_health": "You are already at the maximum amount of health",
-  "lifesteal.gameplay.update_health": "%s Health",
-
-  "lifesteal.heart.disabled": "Hearts are disabled.",
-
-  "lifesteal.withdraw.altar": "Please use the altar to withdraw hearts instead.",
-  "lifesteal.withdraw.heart": "Converted %s health into %s hearts",
-  "lifesteal.withdraw.heart.single": "Converted %s health into a heart",
-  "lifesteal.gift.altar": "Please use the altar to gift hearts instead.",
-  "lifesteal.gift.none": "Can't gift to nobody.",
-  "lifesteal.gift.multiple": "Can't gift to multiple folks at once.",
-  "lifesteal.gift.self": "%s is you, you can't gift to yourself!",
-  "lifesteal.gift.over_limit": "Cannot gift more than the legal amount.",
-  "lifesteal.gift.success": "Gifted %s health to %s.",
-  "lifsteal.gift.received": "Received %s health from %s.",
-
-  "lifesteal.gift.heart.disabled": "Heart gifting is disabled",
-  "lifesteal.gift.heart.single": "Gifted one heart",
-  "lifesteal.gift.receiver.max_health": "%s cannot accept this much health",
-
-  "lifesteal.player.alive": "%s is still alive",
-  "lifesteal.player.dead": "%s is dead",
-  "lifesteal.player.revived.sender": "You have revived %s",
-  "lifesteal.player.revived.receiver": "You've been resurrected from the grave by %s",
-  "lifesteal.player.not_found": "%s doesn't exist",
-  "lifesteal.revive.self": "%s is you, you can't revive yourself!"
 }
 ```
 4. Change the text. The text is located after the semicolon `:`. The `%s` represents data that can be inserted. Make sure not to remove a `%s` in the final text if it was already present! This could cause issues with translations.
 5. Save the file and insert the datapack into the `world/datapacks` folder and do `/datapacks enable <lifesteal_datapack>` after restarting
 
 ## How to edit block tags:
+**Note:** When using the example data, be sure to redownload it when updating the mod if you find weird translations, missing recipes, weird ore generation, etc.
 1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
 2. Locate `data/minecraft/tags/block/mineable`
 3. In this directory a block can be assigned a tool by putting `tool_name.json` and filling it out with the following:
