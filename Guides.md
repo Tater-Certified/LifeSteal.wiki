@@ -42,7 +42,7 @@ You should get an output that either says you revived the person, or that it fai
 There is an admin command to do this: `/admin-revive <player>`
 
 ## How to configure ores with a datapack:
-1. Download the [Example Pack](https://github.com/user-attachments/files/18325847/lifesteal_example_pack.zip)
+1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
 2. Locate `data/lifesteal/worldgen/placed_feature/heart_ore.json`
 3. Open the file:
 ```json
@@ -117,7 +117,7 @@ There is an admin command to do this: `/admin-revive <player>`
 8. Save the files and insert the datapack into the `world/datapacks` folder and do `/datapacks enable <lifesteal_datapack>` after restarting
 
 ## How to configure recipes with a datapack
-1. Download the [Example Pack](https://github.com/user-attachments/files/18325847/lifesteal_example_pack.zip)
+1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
 2. Locate `data/lifesteal/recipe`
 3. Select the json of the item whose recipe should be changed:
 ```json
@@ -148,7 +148,7 @@ Additionally keys can be added or removed just be adding or removing lines in th
 **Note: Recipes can also be created by adding new json files to the datapack**
 
 ## How to configure loot tables:
-1. Download the [Example Pack](https://github.com/user-attachments/files/18325847/lifesteal_example_pack.zip)
+1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
 2. Locate `data/lifesteal/loot_table/blocks`
 3. Open the json for the block whose loot table should be edited:
 ```json
@@ -211,7 +211,7 @@ Additionally keys can be added or removed just be adding or removing lines in th
 5. Save the files and insert the datapack into the `world/datapacks` folder and do `/datapacks enable <lifesteal_datapack>` after restarting
 
 ## How to configure text:
-1. Download the [Example Pack](https://github.com/user-attachments/files/18325847/lifesteal_example_pack.zip)
+1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
 2. Locate `data/lifesteal/lang/en_us.json`
   - If your language is not present, feel free to create your own file and translate all of the keys!
 3. Open the file:
@@ -263,7 +263,7 @@ Additionally keys can be added or removed just be adding or removing lines in th
 5. Save the file and insert the datapack into the `world/datapacks` folder and do `/datapacks enable <lifesteal_datapack>` after restarting
 
 ## How to edit block tags:
-1. Download the [Example Pack](https://github.com/user-attachments/files/18325847/lifesteal_example_pack.zip)
+1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
 2. Locate `data/minecraft/tags/block/mineable`
 3. In this directory a block can be assigned a tool by putting `tool_name.json` and filling it out with the following:
 ```json
