@@ -38,6 +38,7 @@ Ex: `deathCriteria` -> `death_criteria`. These changes are reflected below.
 - `lifesteal:enable_anti_heart_dupe`: Prevents getting hearts from players that are already at the minimum hearts.
 ## Altar Block
 - `lifesteal:altar_block`: What block to set as the altar center
+- `lifesteal:altar_animations`: If the altar should play particle animations
 ## World
 - `lifesteal:heart_craft_in_crafter`: If a heart item can be crafted in a crafter.
 
