@@ -43,7 +43,7 @@ There is an admin command to do this: `/admin-revive <player>`
 
 ## How to configure ores with a datapack:
 **Note:** When using the example data, be sure to redownload it when updating the mod if you find weird translations, missing recipes, weird ore generation, etc.
-1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
+1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip). Make sure have the correct version. Check the GitHub history button to select the correct version
 2. Locate `data/lifesteal/worldgen/placed_feature/heart_ore.json`
 3. Open the file:
 ```json
@@ -119,7 +119,7 @@ There is an admin command to do this: `/admin-revive <player>`
 
 ## How to configure recipes with a datapack
 **Note:** When using the example data, be sure to redownload it when updating the mod if you find weird translations, missing recipes, weird ore generation, etc.
-1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
+1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip). Make sure have the correct version. Check the GitHub history button to select the correct version
 2. Locate `data/lifesteal/recipe`
 3. Select the json of the item whose recipe should be changed:
 ```json
@@ -151,7 +151,7 @@ Additionally keys can be added or removed just be adding or removing lines in th
 
 ## How to configure loot tables:
 **Note:** When using the example data, be sure to redownload it when updating the mod if you find weird translations, missing recipes, weird ore generation, etc.
-1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
+1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip). Make sure have the correct version. Check the GitHub history button to select the correct version
 2. Locate `data/lifesteal/loot_table/blocks`
 3. Open the json for the block whose loot table should be edited:
 ```json
@@ -215,7 +215,7 @@ Additionally keys can be added or removed just be adding or removing lines in th
 
 ## How to configure text:
 **Note:** When using the example data, be sure to redownload it when updating the mod if you find weird translations, missing recipes, weird ore generation, etc.
-1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
+1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip). Make sure have the correct version. Check the GitHub history button to select the correct version
 2. Locate `data/lifesteal/lang/en_us.json`
   - If your language is not present, feel free to create your own file and translate all of the keys!
 3. Open the file:
@@ -234,7 +234,7 @@ Additionally keys can be added or removed just be adding or removing lines in th
 
 ## How to edit block tags:
 **Note:** When using the example data, be sure to redownload it when updating the mod if you find weird translations, missing recipes, weird ore generation, etc.
-1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip)
+1. Download the [Example Pack](https://github.com/Tater-Certified/LifeSteal/blob/rewrite/lifesteal-example-datapack.zip). Make sure have the correct version. Check the GitHub history button to select the correct version
 2. Locate `data/minecraft/tags/block/mineable`
 3. In this directory a block can be assigned a tool by putting `tool_name.json` and filling it out with the following:
 ```json
